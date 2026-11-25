@@ -9,7 +9,8 @@ A detailed log, newest first. Add an entry after every working session or run: *
 - **Checked:** every number in the new README also appears in the archived one; the N/8 exact-list counts match `data/eval/scores/v2_answers.md` (flat across 3 runs); every relative link in both files resolves; a grep for names, emails, local paths, vault, interview or internship in the new README finds nothing.
 - **Auto-adjustments:** the old README called both judge spot-checks "human"; per `judge_spotcheck.md` and `eval.md`, v1 was read by Claude and then confirmed by Tianyi, v2 only by Claude. The new limits line says so.
 - **Why:** reviewers should get the demo in a couple of minutes, and it must not read as real or official work.
-- **Stuck / waiting:** Tianyi: read the new README; say whether to push. Separate step to discuss: the public harness files (`decisions.md`, `progress.md`, `issues.md`, `stage.md`, `architecture.md`, `eval.md`) and two data notes carry his name, vault paths and "internship placeholder". The README is still a Claude draft, so stage 6's "in his own words" box stays open.
+- **Pushed:** 2026-11-24, on Tianyi's OK (`6f172f0..d706286`).
+- **Stuck / waiting:** Separate step to discuss: the public harness files (`decisions.md`, `progress.md`, `issues.md`, `stage.md`, `architecture.md`, `eval.md`) and two data notes carry his name, vault paths and "internship placeholder". The README is still a Claude draft, so stage 6's "in his own words" box stays open.
 
 ---
 
