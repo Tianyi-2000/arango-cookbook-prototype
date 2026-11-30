@@ -4,3 +4,11 @@ __pycache__/
 .ipynb_checkpoints/
 .DS_Store
 .obsidian/
+
+# Working notes: kept locally, not published
+architecture.md
+decisions.md
+eval.md
+issues.md
+progress.md
+stage.md
